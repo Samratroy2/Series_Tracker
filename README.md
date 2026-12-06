@@ -5,7 +5,6 @@ A full-stack web application that allows users to track, organize, and manage th
 ## ✨ Features
 
 ### 🔐 Authentication & Security
-
 - User registration and login
 - JWT-based authentication
 - Protected routes for authenticated users
@@ -13,7 +12,6 @@ A full-stack web application that allows users to track, organize, and manage th
 - OTP verification
 
 ### 📺 Content Management
-
 - Add and manage anime, TV series, and movies
 - Upload custom cover images and posters
 - Track episode-wise watching progress
@@ -31,28 +29,24 @@ Organize your content into different categories:
 - Plan to Watch
 
 ### 🔍 Search & Discovery
-
 - Search for anime and series
 - Filter content based on available criteria
 - Explore detailed content pages
 - Browse featured content through slideshows
 
 ### 👥 Community & Clubs
-
 - Create and manage clubs
 - Explore club pages
 - Connect with other users
 - Participate in polls and community activities
 
 ### 👤 User Dashboard & Profile
-
 - Personalized dashboard
 - User profile management
 - Track personal watching activity
 - Manage your watchlist
 
 ### 🎨 User Interface
-
 - Responsive design
 - Sidebar navigation
 - Interactive components
@@ -60,7 +54,6 @@ Organize your content into different categories:
 - User-friendly interface
 
 ### 🛡️ Administration
-
 - Admin dashboard
 - Protected admin routes
 - Administrative content management
@@ -70,7 +63,6 @@ Organize your content into different categories:
 ## 🛠️ Tech Stack
 
 ### Frontend
-
 - React.js
 - JavaScript
 - CSS / Tailwind CSS (where applicable)
@@ -78,7 +70,6 @@ Organize your content into different categories:
 - React Router
 
 ### Backend
-
 - Node.js
 - Express.js
 - RESTful APIs
@@ -86,12 +77,10 @@ Organize your content into different categories:
 - Multer (File Uploads)
 
 ### Database
-
 - MongoDB
 - Mongoose
 
 ### Additional Technologies
-
 - Firebase (where configured)
 - Git & GitHub
 - npm
@@ -165,6 +154,21 @@ ANIME-TRACKER/
 │   ├── package.json
 │   └── server.js
 │
+├── screenshots/
+│   ├── register.png
+│   ├── login.png
+│   ├── home.png
+│   ├── admin panel.png
+│   ├── add series.png
+│   ├── clubs.png
+│   ├── complete.png
+│   ├── watching.png
+│   ├── dropped.png
+│   ├── on hold.png
+│   ├── plan to watch.png
+│   ├── search.png
+│   └── sort.png
+│
 └── README.md
 ```
 
@@ -190,10 +194,10 @@ npm install
 
 ### 3. Install Backend Dependencies
 
-Open another terminal:
+Open another terminal from the project root:
 
 ```bash
-cd Series_Tracker/backend
+cd backend
 npm install
 ```
 
@@ -243,11 +247,11 @@ http://localhost:3000
 
 ## 🔑 Environment Configuration
 
-| Variable     | Description                       |
-| ------------ | --------------------------------- |
-| `MONGO_URI`  | MongoDB connection string         |
+| Variable | Description |
+|---|---|
+| `MONGO_URI` | MongoDB connection string |
 | `JWT_SECRET` | Secret key for JWT authentication |
-| `PORT`       | Backend server port               |
+| `PORT` | Backend server port |
 
 Additional environment variables may be required depending on your Firebase, email, OTP, and file-upload configuration.
 
@@ -255,19 +259,59 @@ Additional environment variables may be required depending on your Firebase, ema
 
 ## 📸 Screenshots
 
-![Register  Page]\(screenshots/register.png)
-![Login  Page]\(screenshots/login.png)
-![Home Page]\(screenshots/home.png)
-![Admin Panel  Page]\(screenshots/admin panel.png)
-![Add series  Page]\(screenshots/add series.png)
-![Clubs  Page]\(screenshots/clubs.png)
-![Complete  Page]\(screenshots/complete.png)
-![Watching Page]\(screenshots/watching.png)
-![Droop  Page]\(screenshots/dropped.png)
-![On Hold  Page]\(screenshots/on hold.png)
-![Plan to Watch  Page]\(screenshots/plan to watch.png)
-![Search Page]\(screenshots/search.png)
-![Sort Page]\(screenshots/sort.png)
+### 🔐 Authentication
+
+![Register Page](screenshots/register.png)
+
+![Login Page](screenshots/login.png)
+
+### 🏠 Main Interface
+
+![Home Page](screenshots/home.png)
+
+### 🛡️ Admin Panel
+
+![Admin Panel Page](screenshots/admin%20panel.png)
+
+### 📺 Series Management
+
+![Add Series Page](screenshots/add%20series.png)
+
+### 👥 Community
+
+![Clubs Page](screenshots/clubs.png)
+
+### 📊 Watchlist Categories
+
+**Completed**
+
+![Completed Page](screenshots/complete.png)
+
+**Currently Watching**
+
+![Watching Page](screenshots/watching.png)
+
+**Dropped**
+
+![Dropped Page](screenshots/dropped.png)
+
+**On Hold**
+
+![On Hold Page](screenshots/on%20hold.png)
+
+**Plan to Watch**
+
+![Plan to Watch Page](screenshots/plan%20to%20watch.png)
+
+### 🔍 Search & Filtering
+
+**Search**
+
+![Search Page](screenshots/search.png)
+
+**Sort**
+
+![Sort Page](screenshots/sort.png)
 
 ---
 
